@@ -1,0 +1,36 @@
+# --- Java & Compilación ---
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+build/
+dist/
+
+# --- NetBeans Specific ---
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+nbactions.xml
+nb-configuration.xml
+
+# --- JavaFX Specific ---
+# Archivos generados por el empaquetado nativo (exe, msi, deb)
+/bundles/
+# Archivos temporales de Scene Builder
+.scenebuilder/
+
+# --- Tomcat / Servidores ---
+/nbproject/ant-deploy.xml
+/nbproject/tomcat-web.xml
+
+# --- Dependencias & Frameworks (MyBatis, Gson) ---
+# Se asume gestión vía Maven (pom.xml). Si es Ant, ignora la carpeta lib
+# lib/
+
+# --- Archivos de Sistema ---
+.DS_Store
+Thumbs.db
+

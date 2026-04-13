@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="720.0" prefWidth="1105.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8" fx:controller="controltodolist.FXMLRegistroUsuarioController">
+   <children>
+      <Pane layoutX="363.0" layoutY="65.0" prefHeight="590.0" prefWidth="380.0" style="-fx-background-color: #fbfbfb; -fx-border-color: #e5e5e5; -fx-border-radius: 5px;">
+         <children>
+            <Label layoutX="127.0" layoutY="34.0" prefHeight="24.0" prefWidth="127.0" text="Crear cuenta">
+               <font>
+                  <Font name="Segoe UI Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="119.0" layoutY="58.0" text="Ingrese todos los campos" textFill="#757474">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="tfNombre" layoutX="60.0" layoutY="112.0" prefHeight="25.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+            <Button layoutX="60.0" layoutY="505.0" mnemonicParsing="false" onAction="#clicRegistrar" prefHeight="29.0" prefWidth="261.0" style="-fx-background-color: #0067c0; -fx-text-fill: white; -fx-background-radius: 6px; -fx-border-radius: 6px; -fx-padding: 6 12 6 12;" text="Guardar">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Label layoutX="59.0" layoutY="89.0" text="Nombre:" textFill="#757474" />
+            <Label layoutX="60.0" layoutY="146.0" text="Apellido Paterno:" textFill="#757474" />
+            <Button layoutX="63.0" layoutY="552.0" mnemonicParsing="false" onAction="#clicCancelar" prefHeight="25.0" prefWidth="261.0" style="-fx-background-color: transparent;" styleClass="inicio-bt" stylesheets="@../../../PacketWorldControlEscritorio/src/controlpacketworld/css/principal.css" text="Cancelar" />
+            <Label layoutX="60.0" layoutY="202.0" text="Apellido Materno:" textFill="#757474" />
+            <Label layoutX="61.0" layoutY="257.0" text="RFC:" textFill="#757474" />
+            <Label layoutX="62.0" layoutY="319.0" text="Fecha de Nacimiento:" textFill="#757474" />
+            <DatePicker fx:id="dpFechaNacimiento" layoutX="60.0" layoutY="342.0" prefHeight="25.0" prefWidth="261.0" />
+            <Label layoutX="60.0" layoutY="379.0" text="Contraseña:" textFill="#757474" />
+            <PasswordField fx:id="pfPassword" layoutX="60.0" layoutY="400.0" prefHeight="27.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+            <PasswordField fx:id="pfPasswordRepetido" layoutX="60.0" layoutY="456.0" prefHeight="27.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+            <Label layoutX="60.0" layoutY="435.0" text="Vuelva a ingresar la contraseña:" textFill="#757474" />
+            <TextField fx:id="tfApellidoPaterno" layoutX="60.0" layoutY="166.0" prefHeight="25.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+            <TextField fx:id="tfApellidoMaterno" layoutX="60.0" layoutY="227.0" prefHeight="25.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+            <TextField fx:id="tfRfc" layoutX="60.0" layoutY="282.0" prefHeight="25.0" prefWidth="261.0" style="-fx-background-color: transparent; -fx-border-color: #e2e2e2; -fx-border-radius: 5px;" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

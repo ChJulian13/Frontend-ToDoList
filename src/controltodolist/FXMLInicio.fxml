@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.web.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="720.0" prefWidth="1105.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controltodolist.FXMLInicioController">
+   <children>
+      <TableView fx:id="tvTareas" layoutX="23.0" layoutY="148.0" prefHeight="549.0" prefWidth="1062.0" stylesheets="@css/style.css">
+        <columns>
+            <TableColumn fx:id="tcTitulo" prefWidth="258.0" text="Título" />
+          <TableColumn fx:id="tcDescripcion" minWidth="0.0" prefWidth="478.0" text="Descripción" />
+          <TableColumn fx:id="tcEstado" prefWidth="184.0" text="Estado" />
+            <TableColumn fx:id="tcFecha" prefWidth="140.0" text="Fecha" />
+        </columns>
+      </TableView>
+      <Label fx:id="lbBienvenida" layoutX="23.0" layoutY="23.0" prefHeight="52.0" prefWidth="478.0" text="Hola Christian ¿Qué haremos hoy?">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="mbEstado" layoutX="249.0" layoutY="104.0" mnemonicParsing="false" stylesheets="@css/style.css" text="Estado">
+        <items>
+          <MenuItem fx:id="miPendientes" mnemonicParsing="false" onAction="#clicMiPendientes" text="Pendientes" />
+          <MenuItem fx:id="miTerminadas" mnemonicParsing="false" onAction="#clicMiTerminadas" text="Terminadas" />
+        </items>
+      </MenuButton>
+      <Button fx:id="btnAgregar" layoutX="23.0" layoutY="104.0" mnemonicParsing="false" onAction="#clicAgregar" style="-fx-background-color: #0067C0; -fx-text-fill: white; -fx-background-radius: 6px; -fx-border-radius: 6px; -fx-padding: 6 12 6 12;" stylesheets="@css/style.css" text="Agregar" />
+      <Button fx:id="btnEditar" layoutX="103.0" layoutY="104.0" mnemonicParsing="false" onAction="#clicEditar" style="-fx-border-color: #CCCCCC;;" stylesheets="@css/style.css" text="Editar" />
+      <Button fx:id="btnTerminada" layoutX="381.0" layoutY="104.0" mnemonicParsing="false" onAction="#clicTerminada" style="-fx-border-color: #CCCCCC;;" stylesheets="@css/style.css" text="Marcar como terminada" />
+      <MenuButton fx:id="mbOpciones" layoutX="977.0" layoutY="23.0" mnemonicParsing="false" stylesheets="@css/style.css" text="Opciones">
+         <items>
+            <MenuItem fx:id="miCambiarContrasenia" mnemonicParsing="false" onAction="#clicCambiarContrasenia" text="Cambiar Contraseña" />
+            <MenuItem fx:id="miCerrarSesion" mnemonicParsing="false" onAction="#clicCerrarSesion" text="Cerrar Sesión" />
+         </items>
+      </MenuButton>
+      <Button layoutX="171.0" layoutY="104.0" mnemonicParsing="false" onAction="#clicEliminar" style="-fx-background-color: #DC282B; -fx-text-fill: white;" stylesheets="@css/style.css" text="Eliminar" />
+   </children>
+</AnchorPane>
